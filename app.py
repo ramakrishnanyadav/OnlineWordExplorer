@@ -1,3 +1,6 @@
+import nltk
+nltk.download('wordnet', quiet=True)
+from nltk.corpus import wordnet
 import streamlit as st
 import wikipedia
 from PyDictionary import PyDictionary
